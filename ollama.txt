@@ -1,0 +1,19 @@
+"""
+Docstring for ollama
+
+--------------------------
+
+
+Ollama is a local runtime that makes us to download and run it and manage LLM on 
+
+our machines...here there is no cloud,no API keys....
+
+
+It solved the problmes of paid cloud llms,internet dependent,....
+
+Ollama--->Runs the models the offline,keep our data private,Avoid API cost
+
+
+
+"""
+

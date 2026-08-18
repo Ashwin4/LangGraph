@@ -1,0 +1,142 @@
+"""
+DAta ingestion:
+----------------
+
+It is the process collection data from diff sources and bringing it into system
+like database,data lake,datawarehouse so it can be stored processed and analyzed.
+
+Database--is designed to store and manage day to day operational data
+
+Mysql,postgresql,sqlserver,oracle,MongoDB
+
+
+datawarehouse--it stores cleaned data ,strucutred data hostorical data for reporting and analysis
+
+what is the total sales in the last 5 years:
+
+which region performed best in the last quarter
+
+Snowflake
+
+google bigquery
+
+amazon redshift
+
+Azure synapse
+
+
+DAta lake:
+----------
+
+it stores raw data in its orginal format--stru,semi,unstru
+
+Hadoop HDFS--it used for storage
+
+goole cloud storage
+
+azure datalake
+
+amazon s3
+
+delta lake iceberg
+
+
+stru data:--data in the table format rows and columns
+
+semi data:--key value pairs,tag related files
+
+{id:101,name:"ak"}
+
+tag:
+---
+<id>101</id>
+<name>AK</name>
+
+unstr data:
+-----------
+
+text ddata
+image
+video
+audio
+
+
+
+diff sources--conenct to a source--API,file,database,streming
+
+read and collect data
+
+validate the data
+
+loda that data destination--another db,datalake,datawarehouse
+
+
+Now data ingestion on langchain:
+---------------------------------
+
+IT means loading our external data--PDF,text files,websites,databases,API into
+langchain so the LLM can use it for answering questions.
+
+
+
+
+
+Components of data ingestion in langchain:
+------------------------------------------
+
+1.load data--pdf,txt,csv,web data.....
+
+from langcahin_comminity.document loader import Pypdfloader
+load=pypdfloader(abc.pdf)
+d=loader.load()
+
+2.Split data:
+
+Here LLM cant read large documents at once
+
+so lanchain splits the text-->making into chunks
+
+
+3.Embeding data
+
+Here LLM search by the meaning,not by keywords
+
+So langchain converts text into vectors
+
+Here each chunk--numerical vector
+
+from langchain_openai import OpenAIembeddings
+emveddings=Openembeddings()
+
+
+
+
+4.Store data
+
+Store the vectors for fast retreieval
+
+from langchain_comminty.vectorstores import FAISS
+vs=FAISS.fromdoc(chunks,emebddings)
+
+
+
+Now our data is ingested.
+
+what happens after ingestion?
+-----------------------------
+
+USer question?
+---convert that question to vector
+---find relavant chunks
+---Sending chunks + Questoin to LLM
+---LLM answers using our data
+
+This is called RAG
+
+
+In langchain data ingestion means making our data searchable and usable by the LLM at run time.
+
+
+
+"""
+

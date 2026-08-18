@@ -1,0 +1,30 @@
+"""
+Docstring for Data_transformation:
+==================================
+
+Converting data from one from into another.
+
+Here the raw data is changed into a better shape.
+
+the raw data is messy,inconsistent,diff formats....so we need to transform that then we can
+make clean,strucuterd data.thenwe can do easily analysis.
+
+
+On top of langchain data transformation:
+-------------------------------------------
+
+Data transforamtion in langcahin is the process of converting ingested data into a 
+form that an LLM can understnad and use it effectively.
+
+In langcahin this data tranasforamtion happens after ingestion and before LLM see the data.
+
+1.RAw data--documents
+2.documents-->chunks
+3.chunks to vectors
+4.retreive those chunks
+
+
+
+
+"""
+
